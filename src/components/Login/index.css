@@ -1,0 +1,113 @@
+.jobby-app-container {
+  font-family: 'Roboto';
+  font-weight: bold;
+  background-color: #000000;
+  height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.jobby-form-container {
+  background-color: #272727;
+  width: 80%;
+  padding-left: 2.1rem;
+  padding-right: 2.1rem;
+  padding-top: 1.7rem;
+  padding-bottom: 1.7rem;
+  border-radius: 6px;
+}
+
+@media screen and (min-width: 768px) {
+  .jobby-form-container {
+    width: 50%;
+    padding-left: 4rem;
+    padding-right: 4rem;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+}
+
+.form-details-container {
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .form-details-container {
+    margin-bottom: 1rem;
+  }
+}
+
+.form-logo {
+  width: 40%;
+  margin-bottom: 1.6rem;
+}
+
+.input-details-container {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  font-family: 'Roboto';
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+@media screen and (min-width: 768px) {
+  .input-details-container {
+    margin-left: 5%;
+  }
+}
+
+.input-name-label {
+  font-size: 13px;
+}
+
+.input-text {
+  width: 100%;
+  height: 34px;
+  outline: none;
+  background-color: transparent;
+  padding-left: 0.7rem;
+  color: #f8fafc;
+  border: 2px solid #7e858e;
+  border-radius: 4px;
+  margin-top: 0.5rem;
+  font-size: 12px;
+}
+
+.login-button {
+  width: 100%;
+  height: 34px;
+  font-size: 11px;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #6366f1;
+  border: 0px;
+  border-radius: 4px;
+  outline: none;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.login-failed-msg {
+  font-size: 12px;
+  font-weight: 500;
+  color: #ff0b37;
+  text-align: left;
+}
+
+@media screen and (min-width: 768px) {
+  .input-text {
+    height: 40px;
+    width: 90%;
+  }
+
+  .login-button {
+    width: 40%;
+  }
+
+  .login-failed-msg {
+    text-align: center;
+  }
+}

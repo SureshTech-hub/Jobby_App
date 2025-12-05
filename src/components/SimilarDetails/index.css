@@ -1,0 +1,63 @@
+.each-similar-job-item-container {
+  background-color: #272727;
+  border-radius: 10px;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 1rem;
+  margin-bottom: 1.4rem;
+}
+
+@media screen and (min-width: 768px) {
+  .similar-job-details-container-section {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .each-similar-job-item-container {
+    width: 40%;
+    margin-right: 3rem;
+  }
+}
+
+.similar-job-img-with-titleAndRating-section {
+  display: flex;
+  align-items: center;
+  padding-bottom: 1.5rem;
+}
+
+.similar-job-company-logo {
+  width: 60px;
+  height: 60px;
+  margin-right: 0.6rem;
+}
+
+.similar-job-title {
+  font-size: 15px;
+}
+
+.similar-job-rating {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+}
+
+.similar-job-icon {
+  font-size: 16px;
+  color: #fbbf24;
+  margin-right: 0.3rem;
+}
+
+@media screen and (min-width: 768px) {
+  .similar-job-title {
+    font-size: 25px;
+  }
+
+  .similar-job-rating {
+    font-size: 20px;
+  }
+
+  .similar-job-icon {
+    font-size: 20px;
+  }
+}

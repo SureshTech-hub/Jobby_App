@@ -1,0 +1,44 @@
+.notFound-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Roboto';
+  font-weight: bold;
+  color: #f1f5f9;
+  background-color: #000000;
+  height: 100dvh;
+}
+
+.notFound-responsive-container {
+  text-align: center;
+  width: 80%;
+}
+
+.not-found-img {
+  width: 70%;
+}
+
+.page-notFound-heading {
+  font-size: 26px;
+}
+
+.page-notFound-description {
+  font-size: 12px;
+  font-weight: 500;
+  color: #cbd5e1;
+}
+
+@media screen and (min-width: 768px) {
+  .not-found-img {
+    width: 50%;
+  }
+
+  .page-notFound-heading {
+    font-size: 35px;
+  }
+
+  .page-notFound-description {
+    font-size: 16px;
+    font-weight: 400;
+  }
+}

@@ -1,0 +1,91 @@
+.nav-bar-container {
+  background-color: #272727;
+  font-family: 'Roboto';
+  position: sticky;
+  top: 0px;
+}
+
+.navbar-content-items {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 1.5rem;
+  margin-right: 1.5rem;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+
+.navbar-logo {
+  width: 100px;
+}
+
+.navbar-menu-icon-items {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-linker {
+  text-decoration: none;
+  margin-right: 1rem;
+}
+
+.navbar-mobile-option-icon {
+  font-size: 25px;
+  color: #ffffff;
+}
+
+.navbar-mobile-button-icon {
+  background-color: transparent;
+  border: 0px;
+  outline: none;
+  cursor: pointer;
+  font-size: 25px;
+  color: #ffffff;
+}
+
+.navbar-lgdevice-option-text {
+  display: none;
+  font-size: 17px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.navbar-lgdevice-Logout-button {
+  display: none;
+}
+
+@media screen and (min-width: 768px) {
+  .navbar-mobile-option-icon {
+    display: none;
+  }
+
+  .navbar-mobile-button-icon {
+    display: none;
+  }
+
+  .navbar-logo {
+    width: 120px;
+    margin-right: 13rem;
+  }
+
+  .navbar-lgdevice-option-text {
+    display: flex;
+  }
+
+  .navbar-lgdevice-Logout-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 110px;
+    height: 36px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #4f46e5;
+    border: 0px;
+    border-radius: 6px;
+    outline: none;
+    cursor: pointer;
+  }
+}

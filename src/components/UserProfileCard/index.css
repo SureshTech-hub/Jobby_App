@@ -1,0 +1,32 @@
+.failure-profilt-containerr {
+  font-family: 'Roboto';
+  font-weight: bold;
+}
+
+.retry-profilt-button {
+  font-size: 13px;
+  width: 120px;
+  height: 36px;
+  background-color: #4f46e5;
+  color: #ffffff;
+  border: 0px;
+  border-radius: 7px;
+  outline: none;
+  cursor: pointer;
+}
+
+@media screen and (min-width: 768px) {
+  .retry-profilt-button {
+    width: 100px;
+    height: 38px;
+  }
+}
+
+.loader-profile-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+  max-height: 60vh;
+  width: 200px;
+}

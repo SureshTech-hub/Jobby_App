@@ -1,0 +1,103 @@
+.Home-container {
+  background-color: #121212;
+  padding-bottom: 2rem;
+}
+
+.home-with-image-container {
+  list-style-type: none;
+  padding-inline-start: 0px;
+}
+
+@media screen and (min-width: 768px) {
+  .home-with-image-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 2rem;
+    height: 100vh;
+  }
+}
+
+.home-details-container {
+  font-family: 'Roboto';
+  font-weight: bold;
+  color: #f1f5f9;
+  display: flex;
+  flex-direction: column;
+  margin-top: 1.5rem;
+  margin-left: 20px;
+  width: 90%;
+}
+
+.home-sm-image {
+  height: 430px;
+  margin-bottom: 1rem;
+}
+
+.home-lg-image {
+  display: none;
+}
+
+@media screen and (min-width: 768px) {
+  .home-details-container {
+    margin: 0px;
+  }
+
+  .home-sm-image {
+    display: none;
+  }
+
+  .home-lg-image {
+    display: flex;
+    width: 400px;
+    height: 500px;
+  }
+}
+
+.home-title {
+  font-size: 24px;
+}
+
+.home-description {
+  font-size: 12px;
+  color: #cbd5e1;
+  margin-bottom: 1rem;
+}
+
+.find-jobs-button {
+  font-size: 13px;
+  font-weight: 500;
+  color: #ffffff;
+  background-color: #4f46e5;
+  border: 0px;
+  border-radius: 4px;
+  width: 100px;
+  height: 34px;
+  outline: none;
+  cursor: pointer;
+}
+
+.find-jobs-link-button {
+  text-decoration: none;
+}
+
+.jobs-button-link {
+  text-decoration: none;
+}
+
+@media screen and (min-width: 768px) {
+  .home-title {
+    font-size: 36px;
+  }
+
+  .home-description {
+    font-size: 18px;
+    width: 100%;
+    margin-bottom: 4rem;
+  }
+
+  .find-jobs-button {
+    width: 160px;
+    height: 42px;
+  }
+}

@@ -1,0 +1,62 @@
+.employment-type-section {
+  font-family: 'Roboto';
+  font-weight: 500;
+  color: #ffffff;
+  margin-bottom: 2rem;
+}
+
+.employment-type-heading-text {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.list-of-employments-section {
+  list-style-type: none;
+  padding-inline-start: 4px;
+}
+
+.each-type-item {
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+}
+
+.input-checkbox {
+  width: 18px;
+  height: 18px;
+  margin-right: 0.6rem;
+}
+
+.label-text {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.salary-range-section {
+  font-family: 'Roboto';
+  font-weight: 500;
+  color: #ffffff;
+  margin-bottom: 2rem;
+}
+
+.salary-range-heading-text {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.list-of-salaryRange-section {
+  list-style-type: none;
+  padding-inline-start: 4px;
+}
+
+.each-range-item {
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+}
+
+.input-radio {
+  width: 18px;
+  height: 18px;
+  margin-right: 0.6rem;
+}
